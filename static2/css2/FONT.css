@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(200, 181, 167);
+    font-family: sans-serif;
+    margin: 12;
+    padding: 134;
+    
+}
+#header{
+    background-color: rgb(84, 169, 141);
+    font-style: initial;
+    flex-direction: column-reverse;
+    scrollbar-color: initial;
+}
+#safi{
+    background-color: rgb(157, 208, 191);
+    font-size: small;
+    flex-direction: column-reverse;
+    
+}

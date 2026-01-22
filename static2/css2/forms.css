@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(138, 148, 144);
+    text-transform: capitalize;
+    animation: backwards;
+}
+h1{
+    text-align: center;
+    color: rgb(56, 146, 211);
+    aspect-ratio: unset;
+}
+#myform{ background-color: rgb(183, 156, 156);
+    width:auto;
+    border:cyan;
+    margin: 30%;
+text-align: center;
+padding: 20px;
+border-radius: 20xp;
+}
+input,textarea{
+    width:100%;
+    border: 1px;
+    border: radius 5px;
+    padding: 5px;
+}
+label{font-weight: bold;}
+#mybtn{
+    background-color: rgb(170, 167, 104);
+    width: 100%;
+    color: rgb(14, 101, 147);
+}
